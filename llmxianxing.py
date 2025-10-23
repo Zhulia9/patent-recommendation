@@ -17,9 +17,9 @@ PATENT_ID_COL = "patent_id"
 CONTENT_COL   = "content"
 
 # DeepSeek API
-API_URL  = "https://api.deepseek.com/chat/completions"
-MODEL    = "deepseek-chat"
-API_KEY  = "sk-2afbce9c3a014956a2d1eb864f426e65"
+API_URL  = "X"
+MODEL    = "X"
+API_KEY  = "X"
 
 # 速率与健壮性
 REQ_TIMEOUT   = 60
